@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Dipendra Roka 👋
 
-<!--
-**DipendraRoka-js/DipendraRoka-js** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer and AI enthusiast who loves building intelligent systems and clean web experiences. I work across the full stack — from crafting interfaces to training machine learning models.
 
-Here are some ideas to get you started:
+## 🛠 Languages & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Python` `Java` `JavaScript` `HTML` `CSS`
+
+## 🤖 AI & Machine Learning
+
+- Built and trained machine learning and deep learning models
+- Experience with model design, data preprocessing, and evaluation
+- Passionate about applying AI to solve real-world problems
+
+## 📌 What I'm up to
+
+- 🔭 Currently working on AmazonProject
+- 🌱 Exploring react, AI, and revision on Oldthings
+- 💬 Ask me about Python, AI/ML, or web development
+- 📫 Reach me atc dipendraroka@gmail.com
+
+## 🔗 Links
+
+[Portfolio](https://yoursite.com) · [LinkedIn](https://linkedin.com/in/you) · [Twitter / X](https://twitter.com/you)
