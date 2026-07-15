@@ -21,4 +21,4 @@ I'm a developer and AI enthusiast who loves building intelligent systems and cle
 
 ## 🔗 Links
 
-[Portfolio](https://yoursite.com) · [LinkedIn](https://linkedin.com/in/you) · [Twitter / X](https://twitter.com/you)
+[Portfolio](https://www.dipendraroka.com.np/)· [LinkedIn](https://www.linkedin.com/in/dipendra-roka-207b89397/) · [Facebook/ F](https://www.facebook.com/dip.rokamagar)
